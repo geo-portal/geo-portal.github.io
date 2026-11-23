@@ -66,6 +66,9 @@ entries:
       - title: Predstavitev
         url: /geoplan3d.html
         output: web
+      - title: Novosti
+        url: /geoplan3d_novosti.html
+        output: web
 
   - title: Novice
     output: web

@@ -14,7 +14,7 @@ Oglejte si krajši [povzetek aplikacije](https://level2.si/resitve/geoplan3d/) n
 Za dostop je zahtevan uporabniški račun GEO-PORTAL-a z vključenim dostopom do aplikacije. Novi uporabniki se lahko preko zgornje povezave registrirajo, 
 obstoječi pa si lahko vklopijo dostop. Več v poglavju [Registracija in vklop](/geoplan3d.html#registracija-in-vklop).
 
-{% include image.html file="plan3d/geoplan3d.png" alt="geoplan3d" caption="Aplikacija GeoPlan3D" %}
+{% include image.html file="plan3d/geoplan3d_2.png" alt="geoplan3d" caption="Aplikacija GeoPlan3D" %}
 
 ## Prenos podatkov 
 
@@ -63,7 +63,7 @@ Za območje prenesemo ortofoto v najvišji ločljivosti (12,5cm) v GeoTIFF ali T
 
 Območje zanimanja lahko določimo na več načinov:
 
-1. Narišemo poljubni poligon.
+1. Narišemo poljubni poligon. Lahko uporabimo pravokotni način v katerem s tremi kliki narišemo pravilni pravokotnik.
 2. Iz izbranega rezultata iskanja kreiramo poligon z rezultatom v sredini, velikost določimo v nastavitvah.
 3. Na podlagi klika na karto kreiramo poligon z lokacijo v sredini, velikost iz nastavitev.
 4. Trenutni pogled karte uporabimo za kreiranje poligona.
@@ -119,10 +119,10 @@ Plačila se izvajajo preko aplikacije, za popust v primeru več uporabniških ra
 ## Ostale možnosti
 
 ### Shranjevanje 2D/3D
-Linijo ali poligon na karti lahko shranimo v GeoJSON, pri tem pa lahko lomne točke napnemo na 3D koordinate iz DMR (opcijsko lahko določimo tudi fiksen odmik Z koordinat od terena).
+Linijo ali poligon na karti lahko shranimo v GeoJSON ali DXF, pri tem pa lahko lomne točke napnemo na 3D koordinate iz DMR (opcijsko lahko določimo tudi fiksen odmik Z koordinat od terena).
 
 ### Nalaganje
-Linijo ali poligon lahko tudi naložimo iz računalnika na karto (GeoJSON, GPX)
+Linijo ali poligon lahko tudi naložimo iz računalnika na karto (GeoJSON, GPX, DXF)
 
 ### Profil terena in 3D statistika
 Izdelamo lahko interaktivni vzdolžni profil terena linije z 3D podatki: razdalja 3D, višinski razpon, spust, dvig, povprečni/minimalni/maksimalni nakloni, ...
