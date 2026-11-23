@@ -2,6 +2,7 @@
 title: GeoPlan3D novosti
 permalink: geoplan3d_novosti.html
 folder: plan3d
+last_updated: 23.11.2026
 ---
 
 Kratek pregled novosti v aplikaciji GeoPlan3D.
