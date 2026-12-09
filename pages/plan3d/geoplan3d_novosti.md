@@ -7,6 +7,9 @@ last_updated: 23.11.2026
 
 Kratek pregled novosti v aplikaciji GeoPlan3D.
 
+`9.12.2026`
+- Okno za izvoz vektorskih podatkov izpiše datum stanja podatkov za sklope GJI (Gospodarske javne infrastrukture) in KN (Katastra nepremičnin).
+
 `23.11.2026`
 - Pri izvozu DOF-a je dodan TIFF format z pripadajočo "ESRI World" datoteko TFW.
 - Dodana je možnost uvoza in shranjevanja geometrij v DXF formatu.
