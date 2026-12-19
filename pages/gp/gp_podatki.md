@@ -89,7 +89,8 @@ Gospodarska javna infrastruktura (GJI) so objekti in omrežja neposredno namenje
 ali lokalnega pomena iz področij prometa, energetike, komunalnega gospodarstva, elektronskih komunikacij, upravljanja z 
 vodami in gospodarjenja z drugimi vrstami naravnega bogastva ali varstva okolja.
 Geodetska uprava vodi zbirni kataster GJI, ki predstavlja centralno evidenco za celotno državo.
-{% include stanje.html content="5.12.2026" %}
+{% capture gji_status %}<span id="gji-source-status">-</span>{% endcapture %}
+{% include stanje.html content=gji_status %}
 
 - Prikaz šifrantov strukture GJI za opisne podatke elementov na lokaciji
 - Povezava na ePRS preko polj MAT_ST in MAT_GJS za več podatkov o upravljalcu ali izvajalcu javne službe
@@ -107,7 +108,8 @@ Geodetska uprava vodi zbirni kataster GJI, ki predstavlja centralno evidenco za 
 ### Kataster nepremičnin (Parcele, Stavbe)
 Kataster nepremičnin je temeljna evidenca o položaju, obliki, fizičnih in drugih lastnostih parcel, stavb in delov stavb. 
 Predstavlja podlago za zemljiškoknjižni vpis stvarnih pravic na nepremičninah.
-{% include stanje.html content="15.12.2026" %}
+{% capture kn_status %}<span id="kn-source-status">-</span>{% endcapture %}
+{% include stanje.html content=kn_status %}
 
 - Iskanje po katastrski občini in parcelni številki ali številki stavbe
 - [Izpis lastništva parcele brez fizičnih oseb](https://site.geo-portal.si/2024-05-15-prenova-parcele.html#1-izpis-podatkov)
@@ -149,3 +151,5 @@ Ostale vsebine se dodajajo glede na posamezne potrebe naročnika.
 
 ## Podatki naročnika
 Podatki naročnika se pripravijo in integrirajo v sistem glede na želje naročnika.
+
+<script src="js/source-status.js" defer></script>
