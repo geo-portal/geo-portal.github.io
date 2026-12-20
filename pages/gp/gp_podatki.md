@@ -119,8 +119,9 @@ Predstavlja podlago za zemljiškoknjižni vpis stvarnih pravic na nepremičninah
 
 ### Register prostorskih enot in naslovov
 Register prostorskih enot (RPE) je evidenca o administrativno določenih prostorskih enotah (občine, naselja, upravne enote, ulice, šolski okoliši, krajevne skupnosti, poštni okoliši,...).
-Register naslovov je evidenca podatkov o naslovih.
-{% include stanje.html content="7.12.2026" %}
+Register naslovov je evidenca podatkov o naslovih (hišnih številkah).
+{% capture kn_status %}<span id="kn-source-status">-</span>{% endcapture %}
+{% include stanje.html content=kn_status %}
 
 - Iskanje po naslovu, naselju ali občini
 - Izpis najbližjega naslova in razdaljo od izbrane lokacije
