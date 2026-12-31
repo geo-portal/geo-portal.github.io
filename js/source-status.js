@@ -1,7 +1,8 @@
 (function () {
     const sources = {
         gji: document.getElementById('gji-source-status'),
-        kn: document.getElementById('kn-source-status')
+        kn: document.getElementById('kn-source-status'),
+        rpe: document.getElementById('rpe-source-status')
     };
 
     Object.values(sources).forEach(function (element) {
@@ -17,7 +18,8 @@
         })
         .then(function (data) {
             Object.keys(sources).forEach(function (source) {
-                const value = data && data[source] && data[source].source_status_date;
+                const statusSource = source === 'rpe' ? 'kn' : source;
+                const value = data && data[statusSource] && data[statusSource].source_status_date;
                 const date = typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
                     ? new Date(value + 'T00:00:00Z')
                     : null;

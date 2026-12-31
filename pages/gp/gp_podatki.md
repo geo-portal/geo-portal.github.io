@@ -45,6 +45,15 @@ Vsebuje:
 - poplavne dogodke
 {% include stanje.html content="21.9.2025" %}
 
+### Integralna karta razredov poplavne nevarnosti (IKRPN)
+Osnovni namen podatkovnega sloja je opredelitev pogojev in omejitev za izvajanje posegov v prostor in dejavnosti na območjih, ogroženih zaradi poplav. Podatki so namenjeni tudi načrtovanju ukrepov zmanjševanja poplavne ogroženosti, načrtovanju prostorskih ureditev in posegov v prostor ter obveščanju o poplavnih razmerah.
+Vsebuje:
+- majhne poplavne nevarnosti (Pm), kjer je pri pretoku Q100 ali gladini G100 globina vode manjša od 0,5 m oziroma zmnožek globine in hitrosti vode manjši od 0,5m2/s. 
+- srednje poplavne nevarnosti (Ps), kjer je pri pretoku Q100 ali gladini G100 globina vode enaka ali večja od 0,5 m in manjša od 1,5 m oziroma zmnožek globine in hitrosti vode enak ali večji od 0,5 m2/s in manjši od 1,5 m2/s oziroma, kjer je pri pretoku Q10 ali gladini G10 globina vode večja od 0,0 m. 
+- velike poplavne nevarnosti (Pv), kjer je pri pretoku Q100 ali gladini G100 globina vode enaka ali večja od 1,5 m oziroma zmnožek globine in hitrosti vode enak ali večji od 1,5 m2/s. 
+- preostale poplavne nevarnosti (Pp), kjer poplava nastane zaradi izrednih naravnih ali od človeka povzročenih dogodkov (npr. izredni meteorološki pojavi ali poškodbe ali porušitve protipoplavnih objektov ali drugih vodnih objektov). V praksi se med ta območja uvrščajo območja poplavne nevarnosti med Q100 in Q500. 
+{% include stanje.html content="21.8.2026" %}
+
 ### Vodna knjiga
 Vodna knjiga je javna evidenca, ki vsebuje podatke o: podeljenih vodnih pravicah (vodna dovoljenja in koncesije), posebni 
 rabi vode in izdanih vodnih soglasjih.
@@ -84,7 +93,7 @@ V metričnem smislu so enaki načrtu ali karti.
 - [Možnosti podlag in dodatnih slojev](sklopi.html#možnosti-podlag-in-dodatnih-slojev)
 - Možnost [prikaza datuma snemanja posameznega lista](https://site.geo-portal.si/2020-02-27-nasvet-datum-snemanja-dof.html)
 
-### Gospodarska javna infrastruktura (GJI)
+### Zbirni kataster gospodarske javne infrastrukture (ZKGJI)
 Gospodarska javna infrastruktura (GJI) so objekti in omrežja neposredno namenjeni izvajanju nalog javnih služb državnega 
 ali lokalnega pomena iz področij prometa, energetike, komunalnega gospodarstva, elektronskih komunikacij, upravljanja z 
 vodami in gospodarjenja z drugimi vrstami naravnega bogastva ali varstva okolja.
@@ -120,7 +129,8 @@ Predstavlja podlago za zemljiškoknjižni vpis stvarnih pravic na nepremičninah
 ### Register prostorskih enot in naslovov
 Register prostorskih enot (RPE) je evidenca o administrativno določenih prostorskih enotah (občine, naselja, upravne enote, ulice, šolski okoliši, krajevne skupnosti, poštni okoliši,...).
 Register naslovov je evidenca podatkov o naslovih (hišnih številkah).
-{% include stanje.html content="19.12.2026" %}
+{% capture rpe_status %}<span id="rpe-source-status">-</span>{% endcapture %}
+{% include stanje.html content=rpe_status %}
 
 - Iskanje po naslovu, naselju ali občini
 - Izpis najbližjega naslova in razdaljo od izbrane lokacije
